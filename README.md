@@ -9,7 +9,7 @@
 
 <div align="center">
 🎓 AI & Data Science Student | AI & Technology Passionate | Curious Learner | Driven by Challenges, Growth & Relentless Effort
-🌱 Currently deepening my skills in DSA , SQL, EDA and backend/database systems<br>
+🌱 Currently developing my skills in DSA , EDA and backend/database systems<br>
 💬 Ask me about: Python, Java, SQL, MongoDB, PostgreSQL<br>
 🚀 Building hackathon projects with team  and exploring AI-powered apps<br>
 📫 Reach me at: yashrajgadilkar191@gmail.com<br>
